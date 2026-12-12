@@ -42,5 +42,6 @@ document.getElementById('list').innerHTML=ps.map(function(p){
   return '<li><span class="meta">'+d+' · '+esc(p.readTime)+'</span><h2><a href="'+esc(p.slug)+'.html">'+esc(p.title)+'</a></h2><p>'+esc(p.summary)+'</p><div class="tags">'+(p.tags||[]).map(function(t){return '<span>'+esc(t)+'</span>';}).join('')+'</div></li>';
 }).join('');
 </script>
+<script src="../chatbot.js"></script>
 </body>
 </html>
